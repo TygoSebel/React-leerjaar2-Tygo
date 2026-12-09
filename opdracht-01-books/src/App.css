@@ -13,6 +13,7 @@
 .nav {
   display: flex;
   align-items: center;
+  list-style: none;
   gap: 0.35rem;
   padding: 0.45rem;
   border: 1px solid rgba(220, 232, 250, 0.16);
@@ -22,18 +23,29 @@
   backdrop-filter: blur(12px);
 }
 
-.nav p {
+.nav ul {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav a {
+  display: block;
   margin: 0;
   padding: 0.7rem 1.35rem;
   border-radius: 999px;
   color: #dce7f7;
   font-size: 0.95rem;
   font-weight: 600;
+  text-decoration: none;
   transition: background-color 180ms ease, color 180ms ease;
 }
 
-.nav p:first-child,
-.nav p:hover {
+.nav li:first-child a,
+.nav a:hover {
   background: #eaf0fb;
   color: #14233b;
 }
@@ -126,7 +138,7 @@ h1 {
 
 @media (prefers-reduced-motion: reduce) {
   .bookCard,
-  .nav p {
+  .nav a {
     transition: none;
   }
 
